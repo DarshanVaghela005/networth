@@ -3,16 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Only this site, Google sign-in and Google's Firebase/Drive servers may run code or receive data -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://apis.google.com https://accounts.google.com https://www.gstatic.com; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://apis.google.com https://accounts.google.com; frame-src https://*.firebaseapp.com https://*.web.app https://accounts.google.com https://apis.google.com; img-src 'self' data: blob: https://*.googleusercontent.com; style-src 'self' 'unsafe-inline' https://accounts.google.com; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#f9f9f7" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="description" content="Private net worth tracker – assets, liabilities, gold, property, loans, budget and reports. Data stays on your phone and your Google Drive." />
+    <meta name="description" content="Private goal planner and net worth tracker: monthly to-dos, every goal to retirement, wealth, budget and reports." />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
-    <title>Net Worth</title>
-    <script type="module" crossorigin src="./index-CntwnlEB.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-DJ4ysfRr.css">
+    <title>Net Worth & Goals</title>
+    <script src="./config.js"></script>
+    <script type="module" crossorigin src="./index-BdtR8rhn.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-D5ZGkQa7.css">
   </head>
   <body>
     <div id="app"></div>

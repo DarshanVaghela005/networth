@@ -6,12 +6,13 @@
 window.NW_CONFIG = {
   // Firebase console → Project settings (⚙) → General → Your apps → Web app → "SDK setup and configuration" → Config
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    storageBucket: "",
-    messagingSenderId: "",
-    appId: "",
+    apiKey: "AIzaSyBWN-9FK_1BWwy1p29HBnnG8GfmyUtAILI",
+  authDomain: "networth-7fa91.firebaseapp.com",
+  projectId: "networth-7fa91",
+  storageBucket: "networth-7fa91.firebasestorage.app",
+  messagingSenderId: "292771351427",
+  appId: "1:292771351427:web:c13379b4bc26fffed9c4b6",
+  measurementId: "G-K1S7RTTP0X"
   },
 
   // Optional: daily backup copy to your Google Drive. Google Cloud console (same project) →
